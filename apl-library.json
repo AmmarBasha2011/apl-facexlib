@@ -3,7 +3,7 @@
  "package": "facexlib",
  "version": "1.0.0",
  "title": "مكتبة facexlib للغة APL",
- "description": "مكتبة facexlib للغة APL. كلمات عربية للغة APL تلف حزمة facexlib.",
+ "description": "أدوات أساسية لمعالجة الوجوه بأسماء عربية: تقييم جودة الصور وشبكاته.",
  "entry": "facexlib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
