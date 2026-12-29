@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة facexlib للغة APL
 
 مكتبة facexlib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `facexlib`.
